@@ -1,0 +1,237 @@
+
+@font-face {
+    font-family: "ade";
+    src: url("Adelline PERSONAL USE ONLY!.ttf");
+}
+
+@font-face {
+    font-family: "bebas";
+    src: url("BebasNeue-Regular.ttf");
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family:"bebas";
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#08111f;
+    color:white;
+}
+
+
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(8,17,31,0.85);
+    backdrop-filter:blur(5px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+}
+
+.logo h1{
+    font-size:38px;
+    color:white;
+    font-family:"ade";
+}
+
+nav ul{
+    display:flex;
+    gap:60px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:#e9bf52;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+    transition:0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:white;
+}
+
+.book-btn{
+    background:#e9bf52;
+    color:white;
+    padding:16px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.book-btn:hover{
+    background:#ddb145;
+}
+
+
+
+.contact-section{
+    padding:180px 60px 80px;
+}
+
+
+
+.contact-title{
+    margin-bottom:50px;
+}
+
+.tagline{
+    font-family:"ade";
+    font-size:55px;
+    color:white;
+}
+
+.contact-title h1{
+    font-size:70px;
+    line-height:1;
+}
+
+
+
+.contact-box{
+    background:#101b2d;
+    border-radius:12px;
+    overflow:hidden;
+    margin-bottom:35px;
+}
+
+.box-header{
+    background:#e9bf52;
+    padding:15px 20px;
+}
+
+.box-header h3{
+    color:white;
+    font-size:38px;
+    letter-spacing:1px;
+}
+
+.box-content{
+    padding:25px;
+}
+
+.box-content p{
+    font-size:18px;
+    color:#d8d8d8;
+    line-height:1.8;
+}
+
+
+
+.full-box{
+    width:48%;
+}
+
+
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+
+
+.map-image{
+    width:100%;
+    margin-top:20px;
+    border-radius:12px;
+    object-fit:cover;
+}
+
+
+
+.social-item{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:25px;
+}
+
+.social-item i{
+    font-size:28px;
+    color:#e9bf52;
+}
+
+.social-item span{
+    font-size:18px;
+    color:#d8d8d8;
+}
+
+
+
+@media(max-width:1000px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .full-box{
+        width:100%;
+    }
+
+}
+
+@media(max-width:700px){
+
+    nav ul{
+        gap:20px;
+    }
+
+    nav ul li a{
+        font-size:16px;
+    }
+
+    .logo h1{
+        font-size:24px;
+    }
+
+    .tagline{
+        font-size:35px;
+    }
+
+    .contact-title h1{
+        font-size:45px;
+    }
+
+    .box-header h3{
+        font-size:26px;
+    }
+
+}
+

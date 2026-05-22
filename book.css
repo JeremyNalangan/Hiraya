@@ -1,0 +1,245 @@
+@font-face {
+    font-family: "ade";
+    src: url("Adelline PERSONAL USE ONLY!.ttf");
+}
+
+@font-face {
+    font-family: "bebas";
+    src: url("BebasNeue-Regular.ttf");
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family:"bebas";
+}
+
+
+
+
+select{
+    background:#101b2d;
+    color:white;
+}
+
+select option{
+    background:#101b2d;
+    color:#e9bf52;
+}
+
+
+
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#27304f;
+    color:white;
+}
+
+
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(8,17,31,0.85);
+    backdrop-filter:blur(5px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+}
+
+.logo h1{
+    font-size:38px;
+    color:white;
+    font-family:"ade";
+}
+
+nav ul{
+    display:flex;
+    gap:60px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:#e9bf52;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.book-btn{
+    background:#e9bf52;
+    color:white;
+    padding:16px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:20px;
+}
+
+
+
+.booking-section{
+    padding:180px 60px 80px;
+}
+
+.booking-title{
+    text-align:center;
+    font-size:90px;
+    margin-bottom:50px;
+    letter-spacing:2px;
+}
+
+
+
+.booking-box{
+    background:#5f6b98;
+    border-radius:20px;
+    padding:50px;
+}
+
+
+
+.booking-form{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:45px;
+}
+
+
+
+.form-group h3{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+
+
+input,
+select{
+    width:100%;
+    height:48px;
+
+    background:transparent;
+
+    border:2px solid #d8d8d8;
+
+    border-radius:5px;
+
+    color:white;
+
+    padding:10px;
+
+    font-size:18px;
+}
+
+
+
+.name-row{
+    display:flex;
+    gap:15px;
+}
+
+.name-row div{
+    width:100%;
+}
+
+.name-row p{
+    margin-top:10px;
+    color:#d8d8d8;
+}
+
+
+
+.button-wrap{
+    display:flex;
+    align-items:end;
+}
+
+.submit-btn{
+    background:#e9bf52;
+
+    color:white;
+
+    border:none;
+
+    padding:18px 40px;
+
+    border-radius:14px;
+
+    font-size:32px;
+
+    font-family:"bebas";
+
+    cursor:pointer;
+}
+
+
+
+@media(max-width:1000px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .booking-form{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:700px){
+
+    nav ul{
+        gap:20px;
+    }
+
+    nav ul li a{
+        font-size:16px;
+    }
+
+    .logo h1{
+        font-size:24px;
+    }
+
+    .booking-section{
+        padding:160px 20px 60px;
+    }
+
+    .booking-title{
+        font-size:45px;
+    }
+
+    .booking-form{
+        grid-template-columns:1fr;
+    }
+
+    .name-row{
+        flex-direction:column;
+    }
+
+}

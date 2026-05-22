@@ -1,0 +1,347 @@
+ @font-face {
+    font-family: "ade";
+    src: url("Adelline PERSONAL USE ONLY!.ttf");
+}
+
+ @font-face {
+    font-family: "bebas";
+    src: url("BebasNeue-Regular.ttf");
+}
+
+@font-face {
+    font-family: "deal";
+    src: url("dealerplate\ california.otf");
+
+}
+
+@font-face {
+    font-family: "arlia";
+    src: url("GillianRegular-V4g5e.ttf");
+}
+
+h1,h3, h2, h4, h5, h6{
+    font-family:"bebas";
+}
+
+
+.tagline1{
+    font-family: "bebas";
+    font-size: 300px;
+    color: #d8d8d8;
+    letter-spacing: 3px;
+}
+
+.tagline{
+    font-weight: bold;
+    font-family: "ade"; 
+    font-size: 48px;
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#08111f;
+    color:white;
+}
+
+
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(8,17,31,0.85);
+    backdrop-filter:blur(5px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+}
+
+.logo h1{
+    font-size:38px;
+    color:white;
+    font-family:"ade";
+}
+
+
+nav ul{
+    display:flex;
+    gap:60px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:#e9bf52;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.book-btn{
+    background:#e9bf52;
+    color:white;
+    padding:16px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:20px;
+}
+
+
+.brand-box{
+    position: absolute;
+    top: -450px;
+    left: 60px;
+    z-index: 10;
+}
+.hero{
+    width:100%;
+    height:100vh;
+    background:url("images/bea.jpg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    display:flex;
+    align-items:end;
+    padding-bottom:50px;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+}
+
+.hero-brand{
+    position:absolute;
+    top:80px;
+    left:60px;
+    z-index:10;
+}
+
+.hero-info{
+    position:relative;
+    z-index:5;
+    width:100%;
+    display:flex;
+    justify-content:flex-start;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:40px;
+    padding-left:60px;
+}
+
+.info-box{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.icon{
+    font-size:45px;
+    color:#f0d17b;
+}
+
+.info-box h3{
+    font-size:35px;
+}
+
+.info-box p{
+    font-size:18px;
+    color:#d8d8d8;
+}
+
+
+
+.rooms{
+    background:
+    linear-gradient(rgba(0,0,0,0.88), rgba(0,0,0,0.88)),
+    url("images/proback.jpg");
+
+    background-size:cover;
+    padding:70px 55px;
+}
+
+.room-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:45px;
+}
+
+.room-card{
+    background:#101b2d;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.room-title{
+    padding:18px 20px;
+}
+
+.room-title h1{
+    font-size:42px;
+    margin-bottom:8px;
+}
+
+.room-title p{
+    color:#d5d5d5;
+    font-size:17px;
+}
+
+.room-card img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+}
+
+.room-content{
+    padding:22px;
+}
+
+.room-content h2{
+    font-size:38px;
+    margin-bottom:18px;
+}
+
+.room-content p{
+    color:#d6d6d6;
+    line-height:1.8;
+    font-size:16px;
+    margin-bottom:25px;
+}
+
+.line{
+    width:100%;
+    height:4px;
+    background:white;
+    margin-bottom:25px;
+}
+
+.room-content button{
+    background:#e9bf52;
+    border:none;
+    color:white;
+    padding:16px 28px;
+    border-radius:10px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+
+
+.explore{
+    background:#d8c18c;
+    padding:80px 50px;
+    text-align:center;
+}
+
+.explore-top h1{
+    color:#112a5c;
+    font-size:40px;
+    font-family:"ade";
+    position:relative;
+    top:-25px;
+}
+
+.explore-top img{
+    width:140px;
+    position:relative;
+    top:-45px;
+}
+
+
+.explore-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+.explore-card{
+    background:#6f685e;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.explore-card img{
+    width:100%;
+    height:270px;
+    object-fit:cover;
+}
+
+.explore-content{
+    padding:20px;
+    color:white;
+    text-align:center;
+}
+
+.explore-content h2{
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.explore-content p{
+    line-height:1.8;
+    font-size:15px;
+}
+
+
+
+@media(max-width:1000px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .room-grid{
+        grid-template-columns:1fr;
+    }
+
+    .explore-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:700px){
+
+    nav ul{
+        gap:20px;
+    }
+
+    nav ul li a{
+        font-size:16px;
+    }
+
+    .logo h1{
+        font-size:24px;
+    }
+
+    .room-title h1,
+    .room-content h2{
+        font-size:28px;
+    }
+
+}

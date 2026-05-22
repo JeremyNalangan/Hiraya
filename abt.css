@@ -1,0 +1,227 @@
+@font-face {
+    font-family: "ade";
+    src: url("Adelline PERSONAL USE ONLY!.ttf");
+}
+
+@font-face {
+    font-family: "bebas";
+    src: url("BebasNeue-Regular.ttf");
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family:"bebas";
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#27304f;
+    color:white;
+}
+
+
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(8,17,31,0.85);
+    backdrop-filter:blur(5px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+}
+
+.logo h1{
+    font-size:38px;
+    color:white;
+    font-family:"ade";
+}
+
+nav ul{
+    display:flex;
+    gap:60px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:#e9bf52;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+    transition:0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:white;
+}
+
+.book-btn{
+    background:#e9bf52;
+    color:white;
+    padding:16px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.book-btn:hover{
+    background:#ddb145;
+}
+
+
+
+.about-section{
+    padding:170px 60px 80px;
+}
+
+
+
+.about-title h1{
+    font-size:48px;
+    color:white;
+    margin-bottom:40px;
+    letter-spacing:2px;
+    font-family:"ade";
+}
+
+
+
+.about-card{
+    background:#101b2d;
+    border-radius:35px;
+    padding:35px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+
+
+.about-image{
+    width:100%;
+    height:430px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    margin-bottom:30px;
+
+    display:block;
+}
+
+
+
+.about-content{
+    background:#111a30;
+    padding:35px;
+    border-radius:22px;
+    margin-top:10px;
+}
+
+.about-content p{
+    font-size:22px;
+    color:#d8d8d8;
+
+    line-height:1.9;
+
+    margin-bottom:35px;
+
+    text-transform:uppercase;
+
+    text-align:justify;
+
+    letter-spacing:1px;
+}
+
+
+
+.about-content p:last-child{
+    margin-bottom:0;
+}
+
+
+
+@media(max-width:1000px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .about-title h1{
+        font-size:60px;
+    }
+
+    .about-content p{
+        font-size:18px;
+    }
+
+    .about-image{
+        height:auto;
+    }
+
+}
+
+@media(max-width:700px){
+
+    nav ul{
+        gap:20px;
+    }
+
+    nav ul li a{
+        font-size:16px;
+    }
+
+    .logo h1{
+        font-size:24px;
+    }
+
+    .about-section{
+        padding:140px 25px 60px;
+    }
+
+    .about-title h1{
+        font-size:42px;
+    }
+
+    .about-card{
+        padding:20px;
+        border-radius:25px;
+    }
+
+    .about-image{
+        border-radius:20px;
+    }
+
+    .about-content{
+        padding:22px;
+    }
+
+    .about-content p{
+        font-size:15px;
+    }
+
+}
